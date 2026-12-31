@@ -5,7 +5,7 @@
 🔗 **Live demo:** https://fde-academy-hackathon-ragnarok-422y.onrender.com  
 🔑 **Demo password:** `test123` for every role (shown on the login screen)
 
-> Built in 12 hours for **RAGnarök**, a forward-deployed-engineer hackathon hosted by Algoleap, December 2026. LaneSure General Insurance is a fictional company; every record is synthetic.
+> *Originally built in 12 hours for **RAGnarök**, a forward-deployed-engineer hackathon hosted by Algoleap — now maintained solo for continued development and portfolio use. The original team submission is preserved at [22yp/fde-academy-hackathon-ragnarok](https://github.com/22yp/fde-academy-hackathon-ragnarok). LaneSure General Insurance is a fictional company; every record is synthetic.*
 
 ---
 
