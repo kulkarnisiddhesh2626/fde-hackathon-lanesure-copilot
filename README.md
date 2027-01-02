@@ -25,6 +25,8 @@ Three kinds of people ask a claims desk the same questions all day — **executi
 ## Try it in two minutes
 🔗 **Live demo:** https://lanesure-copilot-17696677773.asia-south1.run.app  
 🏗️ **Infrastructure:** Google Cloud Run (asia-south1, Mumbai) · container from Artifact Registry · OpenRouter key in Secret Manager
+- **Cold start.** Cloud Run free tier scales to zero; first hit after idle takes ~15-30s while the container spins up and the engine indexes the data room. Baking the built index into the Docker image at build time (planned) would cut this to ~3s.
+| Deploy | Docker · Google Cloud Run (asia-south1) · Cloud Build · Artifact Registry · Secret Manager | Serverless, scales to zero, ₹0 in free tier, native HTTPS, Indian region |
 
 ---
 
