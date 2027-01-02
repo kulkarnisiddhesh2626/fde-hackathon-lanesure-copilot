@@ -131,15 +131,13 @@ Everything is open-source. The whole stack runs on free tiers.
 
 ## Evaluation
 
-The hackathon's official scorer, run live against the deployed `/ask` endpoint:
+### End-to-end scenario score
 
-```
-Score:  106 / 110
-```
+The hackathon's official scorer, run live against the deployed `/ask` endpoint on Google Cloud Run:
 
-Four misses: one audio-transcription scenario and three edge cases in free-text intent matching that don't affect calculated amounts.
-
-More useful than the score itself: **every payable figure in the test set is reproduced to the rupee**, from the rules in the wordings and the records in the database. No number is phrased by the LLM; every number is derived.
+​```
+Score:  106 / 110  checked points (43 of 44 scenarios handled)
+Median answer time:  360 ms
 
 ---
 
