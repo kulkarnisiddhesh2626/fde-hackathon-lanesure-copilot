@@ -23,13 +23,8 @@ Three kinds of people ask a claims desk the same questions all day — **executi
 ---
 
 ## Try it in two minutes
-
-1. Open the [live app](https://fde-academy-hackathon-ragnarok-422y.onrender.com). First request takes ~50s if cold (Render free-tier sleep).
-2. Sign in as **Claims Executive** → password `test123` → ask *"Work out the payable amount on claim CL-26-0004802"*. The answer cites clause C8 of the v4 wording.
-3. Sign out, sign in as **Customer**, ask *"Does the SIU recommend rejecting claim CL-26-0005252?"*. Politely declined — SIU findings aren't shown to customers.
-4. Sign in as **Claims Manager**, ask the same. Answered. Click the SIU source → prompts for an access code (`LANE-SIU-2026`) → unlocks.
-
-That's the trust story in four clicks.
+🔗 **Live demo:** https://lanesure-copilot-17696677773.asia-south1.run.app  
+🏗️ **Infrastructure:** Google Cloud Run (asia-south1, Mumbai) · container from Artifact Registry · OpenRouter key in Secret Manager
 
 ---
 
